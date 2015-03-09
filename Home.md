@@ -2,7 +2,7 @@ Welcome to the matlab-to-physicloud wiki!
 
 The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.
 
-###matlab-server namespace
+###matlab-server and matlab-client Namespaces
 The matlab-server namespace code must be set up and run on a machine that has access to matlab/octave, while 
 The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.
 
@@ -17,4 +17,12 @@ When launching a matlab client, be sure to have a config text file, **config.clj
      :start-t 1.570796}
 Note: if instead of the y-axis, the robot was placed facing the x-axis, start-t is 0.
 
+###Octave/Matlab
+To actually control a system of robots, the user must start up octave or matlab and run the start_pc script.  This script will instantiate a PhysiCloudClient object and pull it into the workspace, called pc (short for physiclient).  This object facilitates communication between the matlab environment and an active physicloud system.  Calls to this object have been wrapped in matlab functions for user simplicity.  
+
+###From here ...
+A matlab api is provided to expose the method calls that send/receive commands/data to PhysiCloud.
+
+###On termination of system ...
+The PhysiCloudClient object has a worker thread running in the background, in order to gracefully kill the client object, call the kill_pc script.
 
