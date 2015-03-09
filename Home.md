@@ -8,3 +8,12 @@ The matlab-client namespace code must be run on the machines that are connected 
 
 ###config.clj
 When launching a matlab client, be sure to have a config text file, **config.clj** which sould be similar to the following:
+
+    {:id  :robot1
+     :ip  "10.10.10.6"
+     :neighbors 2
+     :start-x 0
+     :start-y 0
+     :start-t 1.570796}
+
+
