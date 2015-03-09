@@ -2,11 +2,11 @@ Welcome to the matlab-to-physicloud wiki!
 
 The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.
 
-###matlab-server and matlab-client Namespaces
+###Matlab-server and matlab-client namespaces
 The matlab-server namespace code must be set up and run on a machine that has access to matlab/octave, while 
 The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.
 
-###config.clj
+###Config.clj
 When launching a matlab client, be sure to have a config text file, **config.clj** which sould be similar to the following:
 
     {:id  :robot1
