@@ -15,5 +15,6 @@ When launching a matlab client, be sure to have a config text file, **config.clj
      :start-x 0
      :start-y 0
      :start-t 1.570796}
+Note: if instead of the y-axis, the robot was placed facing the x-axis, start-t is 0.
 
 
