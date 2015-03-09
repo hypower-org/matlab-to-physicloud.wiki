@@ -28,8 +28,8 @@ Supported robot commands (.m functions) include:
 
 ###On termination of system ...
 The PhysiCloudClient object has a worker thread running in the background, in order to gracefully kill the client object, call the kill_pc script.
-*drive_cmd
-*stop_cmd
-*reset_state_vars
-*get_state
+- drive_cmd
+- stop_cmd
+- reset_state_vars
+- get_state
 
