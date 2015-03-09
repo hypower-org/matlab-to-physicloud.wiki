@@ -1,6 +1,6 @@
 Welcome to the matlab-to-physicloud wiki!
 
-The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.  The software is built to support a system of 1, 2, or 3 robots.  Each robot will run localization using data from its encoders and a [Phidget Spatial 1056 imu chip](http://www.phidgets.com/products.php?product_id=1056).
+The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.  The software is built to support a system of 1, 2, or 3 robots.  Each robot will run localization using data from its encoders and a [Phidget Spatial 1056 imu chip](http://www.phidgets.com/products.php?product_id=1056).  
 
 ###Matlab-server namespace
 The matlab-server namespace code must be set up and run on a machine that has access to matlab/octave.  More detail on the functionality of this code can be found here.
@@ -23,8 +23,13 @@ Note: if instead of the y-axis, the robot was placed facing the x-axis, start-t 
 To actually control a system of robots, the user must start up octave or matlab and run the start_pc script.  This script will instantiate a PhysiCloudClient object and pull it into the workspace, called pc (short for physiclient).  This object facilitates communication between the matlab environment and an active physicloud system.  Calls to this object have been wrapped in matlab functions for user simplicity.  
 
 ###From here ...
-A matlab api is provided to expose the method calls that send/receive commands/data to PhysiCloud.
+Supported robot commands (.m functions) include:
+
 
 ###On termination of system ...
 The PhysiCloudClient object has a worker thread running in the background, in order to gracefully kill the client object, call the kill_pc script.
+*drive_cmd
+*stop_cmd
+*reset_state_vars
+*get_state
 
