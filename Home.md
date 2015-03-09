@@ -1,10 +1,12 @@
 Welcome to the matlab-to-physicloud wiki!
 
-The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.
+The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.  The software is built to support a system of 1, 2, or 3 robots.  Each robot will run localization using data from its encoders and a [Phidget Spatial 1056 imu chip](http://www.phidgets.com/products.php?product_id=1056).
 
-###Matlab-server and matlab-client namespaces
-The matlab-server namespace code must be set up and run on a machine that has access to matlab/octave, while 
-The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.
+###Matlab-server namespace
+The matlab-server namespace code must be set up and run on a machine that has access to matlab/octave.  More detail on the functionality of this code can be found here.
+
+###Matlab-client namespace
+The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.  More detail on the functionality of this code can be found here.
 
 ###Config.clj
 When launching a matlab client, be sure to have a config text file, **config.clj** which sould be similar to the following:
