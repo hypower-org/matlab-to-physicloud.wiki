@@ -9,7 +9,7 @@ The matlab-server namespace code must be set up and run on a machine that has ac
 The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.  More detail on the functionality of this code can be found [here](https://github.com/hypower-org/matlab-to-physicloud/wiki/matlab-client).
 
 ###Config.clj
-When launching a matlab client, be sure to have a config text file, **config.clj** which sould be similar to the following:
+When launching a matlab client, be sure to have a config .clj file in the same directory, **config.clj** which sould be similar to the following:
 
     {:id  :robot1
      :ip  "10.10.10.6"
