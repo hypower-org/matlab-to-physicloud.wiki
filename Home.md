@@ -6,7 +6,7 @@ The code in this repository allows for a user to leverage physicloud to control 
 The matlab-server namespace code must be set up and run on a machine that has access to matlab/octave.  More detail on the functionality of this code can be found [here](https://github.com/hypower-org/matlab-to-physicloud/wiki/matlab-server).
 
 ###Matlab-client namespace
-The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.  More detail on the functionality of this code can be found here.
+The matlab-client namespace code must be run on the machines that are connected to the kobuki robots.  More detail on the functionality of this code can be found [here](https://github.com/hypower-org/matlab-to-physicloud/wiki/matlab-client).
 
 ###Config.clj
 When launching a matlab client, be sure to have a config text file, **config.clj** which sould be similar to the following:
