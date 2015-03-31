@@ -2,4 +2,6 @@ The drive_cmd function will relay velocity commands to the robot in terms of v (
 
 ###Usage
     drive_cmd(pc, ids, vs, ws)
-    drive_cmd(<pc object>, <cell array of robot id strings>, <array of linear velocities>,  <array of angular   velocities>)
+    drive_cmd(<pc object>, <cell array of robot id strings>, <array of linear velocities>,  <array of angular  velocities>)
+
+###Args
