@@ -32,7 +32,8 @@ Supported robot commands (.m functions) include:
 - get_state
 - led_cmd
 - sound_cmd
-- 
+
+Utility functions:
 
 ###On termination of system ...
 The PhysiCloudClient object has a worker thread running in the background, in order to gracefully kill the client object, call the kill_pc script.
