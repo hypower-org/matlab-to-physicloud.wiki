@@ -35,5 +35,15 @@ Once the window in the top left of octave has been navigated to the folder descr
 
     start_pc
 
-Octave will then do the 'dirty work' setting up the rest of the physicloud system.  It will retain control of the command window until everything has been appropriately initialized, and then notify the user that they are good to go!
+Octave will then do the 'dirty work' setting up the rest of the physicloud system.  It will retain control of the command window until everything has been appropriately initialized, and then it will notify the user that the system is up, returning control of the command window to the user.
 
+The user can now drive the robots and send various commands which include the following:
+
+- [drive_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/drive_cmd)
+- [stop_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/stop_cmd)
+- [reset_state_vars](https://github.com/hypower-org/matlab-to-physicloud/wiki/reset_state_vars)
+- [get_state](https://github.com/hypower-org/matlab-to-physicloud/wiki/get_state)
+- [led_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/led_cmd)
+- [sound_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/sound_cmd)
+
+See the code in /matlab-to-physicloud/src/m/gtg_script.m for an example of how these commands can be implemented in a go-to-goal algoirthm.
