@@ -36,7 +36,7 @@ Supported robot commands (.m functions) include:
 Utility functions:
 - [num_agents](https://github.com/hypower-org/matlab-to-physicloud/wiki/num_agents)
 - prep_vals
-- prep_ids
+- [prep_ids](https://github.com/hypower-org/matlab-to-physicloud/wiki/prep_ids)
 
 
 ###On termination of system ...
