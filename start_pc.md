@@ -8,3 +8,4 @@ For convenience purposes, start_pc will also populate the workspace with 2 more 
 - **ids** - the array that can be passed to robot commands
 - **agent_count** - number of robots in system
 
+When finished, to kill any running physicloud network within octave/matlab, call the kill_pc script.  
