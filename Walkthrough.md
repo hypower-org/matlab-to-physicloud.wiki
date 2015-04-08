@@ -10,6 +10,6 @@ To do this, open a terminal on a linux machine, and enter the following command 
 where X is the last digit in the ip address of the robot you are configuring.  If you are asked to confirm the ECDSA key fingerprint just type yes and hit enter.  The password is just'ubuntu'.
 
 Once the ssh command succeeds, use the vim editor to edit the config file with the following command:
-    vim config.clj
+            vim config.clj
 When that 
 
