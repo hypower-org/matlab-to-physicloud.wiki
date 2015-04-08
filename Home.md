@@ -31,7 +31,7 @@ Supported robot commands (.m functions) include:
 - [reset_state_vars](https://github.com/hypower-org/matlab-to-physicloud/wiki/reset_state_vars)
 - [get_state](https://github.com/hypower-org/matlab-to-physicloud/wiki/get_state)
 - [led_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/led_cmd)
-- sound_cmd
+- [sound_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/sound_cmd)
 
 Utility functions:
 
