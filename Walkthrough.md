@@ -5,7 +5,7 @@ First, Place robots around the room as desired.
 Next, you will have to edit their config file to tell them where in the coordinate system they are located, how many neighbors they have, and their robot id tag. 
 To do this, open a terminal on a linux machine, and enter the following command to get access to the robot's computer:
 
-        ssh ubuntu@10.10.10.X
+      ssh ubuntu@10.10.10.X
 
 where X is the last digit in the ip address of the robot you are configuring.  If you are asked to confirm the ECDSA key fingerprint just type yes and hit enter.  The password is just'ubuntu'.
 
