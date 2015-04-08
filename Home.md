@@ -36,6 +36,5 @@ Supported robot commands (.m functions) include:
 Utility functions:
 
 ###On termination of system ...
-The PhysiCloudClient object has a worker thread running in the background, in order to gracefully kill the client object, call the kill_pc script.
-
+The PhysiCloudClient object has a worker thread running in the background, as well as some gui stuff to inspect the physicloud system. In order to gracefully kill these client processes, call the kill_pc script.
 
