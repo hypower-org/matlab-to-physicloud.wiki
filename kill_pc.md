@@ -1,0 +1,1 @@
+This script will do the clean-up of background processes and kill the running system.  It can be called from the command window any time after the workspace has been initialized with a call to the [start_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/start_pc) script
