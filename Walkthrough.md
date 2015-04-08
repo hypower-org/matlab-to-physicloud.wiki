@@ -15,4 +15,17 @@ Once the ssh command succeeds, use the vim editor to edit the config file with t
 
 When the file opens, press the 'i' key to enter insert mode, from there you can use arrow keys and keyboard to navigate and edit the file.  Refer to the [wiki home](https://github.com/hypower-org/matlab-to-physicloud/wiki) for what the config.clj file looks like.  When the config file looks ready, press the esc key, then type ':x' and ENTER to save and close the file.  
 
-Type 'exit' in the terminal to close the ssh connection, and repeat the above process to edit the config files of any other robots in the system.  
+Type 'exit' in the terminal to close the ssh connection, and repeat the above process to edit the config files of any other robots in the system.
+
+Once all the config.clj files are set, reboot the robots and they will automatically start up their physicloud processes.  To reboot a robot, either simply toggle its on/off switch OR enter the following command in the terminal while in an active ssh connection with the robot (see above for making ssh connection):
+
+    sudo shutdown -r now
+
+When the robot boots back up, it will eventually make a beep that indicates it is ready to go!
+
+Once all the robots indicate ready status with a beep, the user can load up the octave environment.
+To load the octave environment, open a terminal and enter the following command:
+
+    octave --force-gui
+
+The Octave user interface should then load up.  The user will then need to navigate the directory window in the top left to the following directory: /home/user/git/matlab-to-physicloud/src/m
