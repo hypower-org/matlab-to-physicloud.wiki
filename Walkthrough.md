@@ -4,6 +4,6 @@ On this page I will give a detailed example of how to use the software within th
 2. Edit their config file to tell them where in the coordinate system they are located, how many neighbors they have, and their robot id tag. 
   * To do this, open a terminal on a linux machine, and enter the following command:
 
-      ssh ubuntu@10.10.10.X
+        ssh ubuntu@10.10.10.X
 
 , where X is the last digit in the ip address of the robot you are configuring.
