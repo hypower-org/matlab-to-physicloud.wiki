@@ -31,7 +31,7 @@ To load the octave environment, open a terminal and enter the following command:
 The Octave user interface should then load up.  The user will then need to navigate the directory window in the top left to the following directory: /home/user/git/matlab-to-physicloud/src/m .
 This directory has all of the matlab/octave code that allows the user to drive the robots.
 
-Once the window in the top left of octave has been navigated to the folder described above, from within the command window, the user should call the start_pc script 
+Once the window in the top left of octave has been navigated to the folder described above, from within the command window, the user should call the [start_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/start_pc) script 
 
     start_pc
 
