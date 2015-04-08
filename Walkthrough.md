@@ -47,3 +47,10 @@ The user can now drive the robots and send various commands which include the fo
 - [sound_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/sound_cmd)
 
 See the code in /matlab-to-physicloud/src/m/gtg_script.m for an example of how these commands can be implemented in a go-to-goal algoirthm.
+
+NOTE: It is prudent to use the reset_state_vars function to reset the robot's localization state values (x, y, theta) often, because the gyroscope sensor causes a fair amount of drift from the real values, and the wheel encoders slip over time, adding to the error.  Realistically, the robots can only move for a few minutes at the most before requiring a reset or a hard reboot of the system.
+
+In order to terminate the system gracefully, simply call the [kill_pc]() script.
+
+
+
