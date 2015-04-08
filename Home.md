@@ -34,7 +34,7 @@ Supported robot commands (.m functions) include:
 - [sound_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/sound_cmd)
 
 Utility functions:
-- num_agents
+- [num_agents](https://github.com/hypower-org/matlab-to-physicloud/wiki/num_agents)
 - prep_vals
 - prep_ids
 
