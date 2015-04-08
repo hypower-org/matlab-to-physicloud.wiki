@@ -5,7 +5,7 @@ The drive_cmd function will relay velocity commands to the robot in terms of v (
     drive_cmd(<pc object>, <cell array of robot id strings>, <array of linear velocities>,  <array of angular  velocities>)
 
 ###Args
-- **pc** - This is the object created on the call to the **start_pc** script
+- **pc** - This is the object created on the call to the [start_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/start_pc) script
 - **ids** - this argument can EITHER be:
  1. A matlab/octave cell array composed of the robot ids, i.e. {'robot1', 'robot2', 'robot3'}
  2. A java array of type String, holding the ids, i.e. the **ids** variable that is created with the call to **start_pc**.  HINT: look at prep_ids for converting a matlab/octave cell array into a java.lang.String array.
