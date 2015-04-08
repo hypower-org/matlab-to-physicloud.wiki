@@ -1,11 +1,11 @@
 The sound_cmd function will play one of the preset sounds on the kobuki robot.  
--0 for ON sound
--1 for OFF sound
--2 for RECHARGE sound
--3 for BUTTON sound
--4 for ERROR sound
--5 for CLEANINGSTART sound
--6 for CLEANINGEND sound
+- 0 for ON sound
+- 1 for OFF sound
+- 2 for RECHARGE sound
+- 3 for BUTTON sound
+- 4 for ERROR sound
+- 5 for CLEANINGSTART sound
+- 6 for CLEANINGEND sound
 
 ###Usage
     sound_cmd(pc, ids, sound)
