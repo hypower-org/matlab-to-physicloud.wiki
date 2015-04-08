@@ -35,3 +35,5 @@ Once the window in the top left of octave has been navigated to the folder descr
 
     start_pc
 
+Octave will then do the 'dirty work' setting up the rest of the physicloud system.  It will retain control of the command window until everything has been appropriately initialized, and then notify the user that they are good to go!
+
