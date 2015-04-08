@@ -28,7 +28,7 @@ This script will wait until the physicloud system is fully initialized and then 
 Supported robot commands (.m functions) include:
 - [drive_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/drive_cmd)
 - [stop_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/stop_cmd)
-- reset_state_vars
+- [reset_state_vars](https://github.com/hypower-org/matlab-to-physicloud/wiki/reset_state_vars)
 - get_state
 - led_cmd
 - sound_cmd
