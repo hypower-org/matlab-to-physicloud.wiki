@@ -34,6 +34,10 @@ Supported robot commands (.m functions) include:
 - [sound_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/sound_cmd)
 
 Utility functions:
+- num_agents
+- prep_vals
+- prep_ids
+
 
 ###On termination of system ...
 The PhysiCloudClient object has a worker thread running in the background, as well as some gui stuff to inspect the physicloud system. In order to gracefully kill these client processes, call the kill_pc script.
