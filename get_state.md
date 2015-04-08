@@ -1,4 +1,4 @@
-The get_state function will rebase the robot's localization to the given coordinates.  This function is extremely usefuel, because the robot's localization algorithm drifts over time.
+The get_state function is used to get state information on the robot.  It includes the robot's x, y, and theta values with respect to the global coordinate system, as well as some other sensor information.
 
 ###Usage
     [x, y, t, rest] = get_state(pc, id)
