@@ -5,7 +5,7 @@ The num_agents function will query the physicloud system to determine the number
     num_agents = num_agents(<pc object>)
 
 ###Args
-- **pc** - This is the object created on the call to the **start_pc** script
+- **pc** - This is the object created on the call to the [start_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/start_pc) script
 
 ###Returns
 The number of robots in the system.
