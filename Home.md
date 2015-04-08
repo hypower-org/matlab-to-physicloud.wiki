@@ -20,7 +20,7 @@ When launching a matlab client, be sure to have a config .clj file in the same d
 Note: if instead of the y-axis, the robot was placed facing the x-axis, start-t is 0.
 
 ###Octave/Matlab
-To actually control a system of robots, the user must start up octave or matlab and run the **start_pc** script.  This script will instantiate a PhysiCloudClient object and pull it into the workspace, called pc (short for physiclient).  This object facilitates communication between the matlab environment and an active physicloud system.  Calls to this object have been wrapped in matlab functions for user simplicity.  
+To actually control a system of robots, the user must start up octave or matlab and run the [start_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/start_pc) script.  This script will instantiate a PhysiCloudClient object and pull it into the workspace, called pc (short for physiclient).  This object facilitates communication between the matlab environment and an active physicloud system.  Calls to this object have been wrapped in matlab functions for user simplicity.  
 
 This script will wait until the physicloud system is fully initialized and then count the agents in the system.  Two variables are created; **agent_count**, which tells the user the number of agents, and **ids**, which is a tag that the user can send as an argument to subsequent calls that require all the robot IDs.
 
