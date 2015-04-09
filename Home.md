@@ -2,7 +2,7 @@ Welcome to the matlab-to-physicloud wiki!
 
 The code in this repository allows for a user to leverage physicloud to control kobuki robots from matlab.  The software is built to support a system of 1, 2, or 3 robots.  Each robot will run localization using data from its encoders and a [Phidget Spatial 1056 imu chip](http://www.phidgets.com/products.php?product_id=1056).  
 
-For a start-to-finish guide on setting up the entire system and driving robots, see the Walkthrough section.
+For a start-to-finish guide on setting up the entire system and driving robots, see the [Walkthrough](https://github.com/hypower-org/matlab-to-physicloud/wiki/Walkthrough) section.
 
 ###Config.clj
 When launching a matlab client, be sure to have a config .clj file in the same directory, **config.clj** which should contain the following keys:
