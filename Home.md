@@ -34,5 +34,5 @@ Utility functions:
 
 
 ###On termination of system ...
-The PhysiCloudClient object has a worker thread running in the background, as well as some gui stuff to inspect the physicloud system. In order to gracefully kill these client processes, call the kill_pc script.
+The PhysiCloudClient object has a worker thread running in the background, as well as some gui stuff to inspect the physicloud system. In order to gracefully kill these client processes, call the [kill_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/kill_pc) script.
 
