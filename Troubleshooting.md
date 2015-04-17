@@ -19,7 +19,7 @@ Solutions:
 ###Problem 3
 When calling the start_pc script, if the physicloud console returns an error saying something like "cannot bind to socket, address already in use", then you most likely forgot to call the kill_pc script last time the system was run.  
 Solutions:
-* Just call the kill_java script and try again.
+* Just call the [kill_java](https://github.com/hypower-org/matlab-to-physicloud/wiki/kill_java) script and try again.
 
 
 ###Problem 4
