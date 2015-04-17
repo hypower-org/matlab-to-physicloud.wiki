@@ -2,7 +2,7 @@ The reset_state_vars function will rebase the robot's localization to the given 
 
 ###Usage
     reset_coords(pc, id, m_coords)
-    reset_state_vars(<pc object>, <robot id string>, <matlab array of [x y t]>)
+    reset_coords(<pc object>, <robot id string>, <matlab array of [x y t]>)
 
 ###Args
 - **pc** - This is the object created on the call to the [start_pc](https://github.com/hypower-org/matlab-to-physicloud/wiki/start_pc) script
