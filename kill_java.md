@@ -1,0 +1,1 @@
+This script is intended for cleanup purposes only.  Often times if things are not working as expected, its because a java process from an old test is still running in the background.  When this is suspected, call the kill_java script and it will remove all currently running java processes from memory.  From there, restart the system and everything should work as expected.
