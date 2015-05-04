@@ -1,6 +1,6 @@
 On this page I will give a detailed example of how to use the software within this repository to drive the YCP robotics lab's kobuki robots using octave:
 
-First, Place robots around the room as desired.
+First, place robots around the room as desired.
 
 Next, you will have to edit their config file to tell them where in the coordinate system they are located, how many neighbors they have, and their robot id tag. 
 To do this, open a terminal on a linux machine, and enter the following command to get access to the robot's computer:
@@ -46,7 +46,7 @@ The user can now drive the robots and send various commands which include the fo
 - [led_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/led_cmd)
 - [sound_cmd](https://github.com/hypower-org/matlab-to-physicloud/wiki/sound_cmd)
 
-See the code in /matlab-to-physicloud/src/m/gtg_script.m for an example of how these commands can be implemented in a go-to-goal algoirthm.
+See the code in /matlab-to-physicloud/src/m/gtg_script.m for an example of how these commands can be implemented in a go-to-goal algorithm.
 
 NOTE: It is prudent to use the [reset_coords](https://github.com/hypower-org/matlab-to-physicloud/wiki/reset_coords) function to reset the robot's localization state values (x, y, theta) often, because the gyroscope sensor causes a fair amount of drift from the real values, and the wheel encoders slip over time, adding to the error.  Realistically, the robots can only move for a few minutes at the most before requiring a reset or a hard reboot of the system.
 
